@@ -20,32 +20,35 @@ Tap a picture to see it full size.
 
 ## Download
 
-Get the latest `JS8Simple-<version>-Windows.zip` from
+Get the latest `JS8Simple-<version>-Setup.exe` from
 [Releases](../../releases).
 
 ## Install
 
-1. Install JS8Call 3.0.3 if you don't have it.
-2. Download `JS8Simple-<version>-Windows.zip` from [Releases](../../releases).
-3. Right-click the zip and choose **Extract All...**
-4. In the box that asks where to extract, type `C:\` and click
-   **Extract**. This makes the folder `C:\JS8Simple`, with
-   `JS8Simple.exe` and a folder called `_internal` inside it. Keep them
-   together - `JS8Simple.exe` will not run without `_internal`.
-5. Double-click `C:\JS8Simple\JS8Simple.exe`. The first time, Windows may
-   show a blue "Windows protected your PC" box because the program isn't
-   code-signed: click **More info**, then **Run anyway**.
-6. Optional: right-click `JS8Simple.exe` and choose **Send to > Desktop
-   (create shortcut)**.
-7. On SETUP pick your radio and its COM port, type your callsign and
+1. Download `JS8Simple-<version>-Setup.exe` from [Releases](../../releases).
+2. Double-click it. Windows may show a blue "Windows protected your PC"
+   box because the program isn't code-signed: click **More info**, then
+   **Run anyway**. Windows then asks for permission to make changes:
+   click **Yes**.
+3. Follow the steps. JS8Simple is installed in
+   `C:\Program Files\JS8Simple`, with a Start menu entry and, if you tick
+   the box, a desktop icon. JS8Simple starts when the installer finishes.
+4. If JS8Call 3.0.3 isn't on the computer yet, JS8Simple installs it
+   for you the first time it starts.
+5. On SETUP pick your radio and its COM port, type your callsign and
    grid, and tap SET UP JS8CALL FOR MY RADIO.
 
-To update to a new version, close JS8Simple and extract the new zip to
-`C:\` the same way, choosing to replace the files. Your settings are
-kept.
+To update, you don't need to do anything: JS8Simple checks for a new
+version when it starts and once a day, shows what's new, and installs it
+when you tap UPDATE NOW. You can also check by hand on ABOUT > CHECK FOR
+UPDATES, or run a newer Setup.exe yourself. Your settings are kept.
+
+If you'd rather not install, each release also has a
+`JS8Simple-<version>-Windows.zip`: extract it to a folder of your own and
+run `JS8Simple.exe` there (keep it next to its `_internal` folder).
 
 To try it with no radio, run `JS8Simple.exe --demo` from a Command
-Prompt in that folder: a pretend JS8Call with a few stations on the air.
+Prompt in `C:\Program Files\JS8Simple`: a pretend JS8Call with a few stations on the air.
 Nothing is transmitted.
 
 Windows 10 and 11. Settings are kept in `%APPDATA%\JS8Simple` and
